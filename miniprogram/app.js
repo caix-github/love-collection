@@ -2,9 +2,9 @@ const { themeById } = require('./utils/theme')
 
 App({
   // 每次发版改这里,双方个人中心底部对比版本号,不一致就是有人没更新
-  version: '1.6.1',
+  version: '1.0.0',
   globalData: {
-    envId: 'cloud1-6gmcszx1cf01cffb',
+    envId: '',
     openid: '',
     user: null,
     couple: null,
@@ -30,7 +30,7 @@ App({
       traceUser: true
     })
 
-    console.log('[love-miniapp] version', this.version)
+    console.log('[couple-miniapp] version', this.version)
 
     this.bootstrap()
   },
