@@ -3,7 +3,7 @@
   "cloudfunctionRoot": "cloudfunctions/",
   "srcMiniprogramRoot": "miniprogram/",
   "compileType": "miniprogram",
-  "appid": "",
+  "appid": "wx2629ed812f2aead5",
   "projectname": "couple-miniapp",
   "libVersion": "3.7.0",
   "packOptions": {

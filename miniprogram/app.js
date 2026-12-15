@@ -4,7 +4,7 @@ App({
   // 每次发版改这里,双方个人中心底部对比版本号,不一致就是有人没更新
   version: '1.0.0',
   globalData: {
-    envId: '',
+    envId: 'cloudbase-d3gdptj5haed10ab8',
     openid: '',
     user: null,
     couple: null,
